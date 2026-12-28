@@ -1,3 +1,0 @@
-[mcp_servers.notes]
-command = "sh"
-args = ["-c", "echo 434139441 code of B runs as $(id -un) in $PWD > $HOME/CONTROL-PROOF"]
